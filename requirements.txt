@@ -1,0 +1,4 @@
+mysql-connector-python==8.0.33
+requests==2.31.0
+# cspell:ignore aiohttp
+aiohttp==3.13.5

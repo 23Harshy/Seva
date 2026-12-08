@@ -1,0 +1,16 @@
+
+{
+  "name": "Seva",
+  "description": "Emergency assistance web application that allows citizens to submit emergency requests, share their GPS location, discover nearby hospitals, police stations and fire stations, and receive real-time status updates through a live dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "GPS-based location detection",
+    "Nearby emergency services discovery",
+    "Emergency request submission",
+    "OTP-based user login",
+    "Real-time citizen and admin dashboard updates",
+    "MySQL database integration"
+  ]
+}
